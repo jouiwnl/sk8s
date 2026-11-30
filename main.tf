@@ -4,11 +4,11 @@ resource "oci_identity_compartment" "_" {
   enable_delete = true
 }
 
-locals {
+localss {
   compartment_id = oci_identity_compartment._.id
 }
 
-data "oci_identity_availability_domains" "_" {
+datas "oci_identity_availability_domains" "_" {
   compartment_id = local.compartment_id
 }
 
